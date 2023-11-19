@@ -1,0 +1,1 @@
+VulcanHandler class documentation
